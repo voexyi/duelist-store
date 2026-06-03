@@ -1,5 +1,6 @@
 import React, { useEffect, useState } from "react";
 import {
+  ArrowLeft,
   ArrowRight,
   Check,
   ChevronDown,
@@ -526,6 +527,9 @@ export default function DuelistStoreWebsite() {
                   <a href="#products" onClick={() => playSound("click")} className="inline-flex items-center justify-center gap-2 rounded-2xl border border-red-500/40 bg-red-500/10 px-6 py-4 font-semibold text-white shadow-[0_0_35px_rgba(239,68,68,.12)] transition-all duration-300 hover:border-red-400/70 hover:bg-red-500/20">
                     Browse Products <ArrowRight className="h-4 w-4" />
                   </a>
+                  <ButtonLink href="https://www.elitepvpers.com/" variant="secondary">
+                    <ArrowLeft className="h-4 w-4" /> Back to ElitePVPers
+                  </ButtonLink>
                   <ButtonLink href="https://discord.gg/duelistgg" variant="secondary">
                     <DiscordLogo /> Join Discord
                   </ButtonLink>
